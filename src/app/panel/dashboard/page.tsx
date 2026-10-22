@@ -10,6 +10,7 @@ import {
   Stack,
   Typography,
 } from "@mui/material";
+import Orders from "../order/page";
 
 export default function Dashboard() {
   return (
@@ -89,6 +90,8 @@ export default function Dashboard() {
           </Box>
         </Grid>
       </Grid>
+
+      <Orders/>
     </Container>
   );
 }
